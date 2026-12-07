@@ -1,0 +1,152 @@
+export const siteConfig = {
+  name: "Usama Ahmad",
+  title: "AI/ML Engineer",
+  description:
+    "Portfolio of Usama Ahmad, AI/ML Engineer building production-ready AI systems with LLMs, computer vision and cloud-native MLOps.",
+  accentColor: "#1d4ed8",
+  social: {
+    email: "ahmadusama34@gmail.com",
+    linkedin: "https://linkedin.com/in/usama-ahmad-85b509136",
+    github: "https://github.com/Usamaniaz219",
+  },
+  aboutMe:
+    "I'm an AI/ML Engineer with 4+ years of experience building production-ready AI systems using LLMs, computer vision and cloud-native MLOps. I design Agentic AI and RAG applications with LangChain and LangGraph, ship scalable FastAPI microservices on Docker and Kubernetes, and run high-throughput inference on NVIDIA Triton, most recently cutting inference costs by 15× while improving throughput by 10×. I hold an M.S. in Electrical Engineering with an AI specialization, where I researched unpaired visible-to-thermal facial image translation.",
+  skills: [
+    "Python",
+    "TypeScript",
+    "PyTorch",
+    "TensorFlow",
+    "OpenCV",
+    "LangChain",
+    "LangGraph",
+    "MCP",
+    "FastAPI",
+    "RAG",
+    "Agentic AI",
+    "Docker",
+    "Kubernetes",
+    "NVIDIA Triton",
+    "AWS",
+    "Azure",
+    "MLflow",
+    "Ray",
+    "Grafana",
+    "PostgreSQL",
+    "Redis",
+    "Milvus",
+    "Pinecone",
+    "n8n",
+  ],
+  projects: [
+    {
+      name: "Cloud Native AI Inference Platform",
+      description:
+        "Kubernetes and NVIDIA Triton based inference platform with automated CI/CD, improving deployment speed and reducing infrastructure costs.",
+      skills: ["Kubernetes", "NVIDIA Triton", "Docker", "CI/CD", "MLOps"],
+    },
+    {
+      name: "Zoning Ordinance Intelligence System",
+      description:
+        "AI-powered RAG system that extracts and structures zoning regulations from HTML, PDF and Word documents using OCR and multimodal understanding.",
+      link: "https://www.zoneomics.com/bassett",
+      skills: ["Python", "OCR", "Docling", "OpenCV", "LLMs", "RAG", "FastAPI"],
+    },
+    {
+      name: "CompAssureEngine (Compliance Assurance Engine)",
+      description:
+        "Agentic RAG platform that audits video advertisements against brand and regulatory rules, orchestrated as a LangGraph DAG over Azure Video Indexer transcripts, OCR and GPT-4o reasoning.",
+      link: "https://github.com/Usamaniaz219/CompAssureEngine",
+      skills: ["LangGraph", "LangSmith", "Azure Video Indexer", "GPT-4o", "FastAPI"],
+    },
+    {
+      name: "Domain-Specific Semantic RAG System",
+      description:
+        "RAG system for legal, medical and financial domains with query decomposition, semantic routing, hybrid dense/sparse retrieval and cross-encoder reranking across multiple LLM providers.",
+      link: "https://github.com/Usamaniaz219/Domain-Specific-Sementic-Rag-System",
+      skills: ["Python", "RAG", "Hybrid Search", "Reranking", "AWS Bedrock"],
+    },
+    {
+      name: "Dino2Vision",
+      description:
+        "Production-ready framework for fine-tuning DINOv2 models for classification and semantic segmentation, with linear, partial and full fine-tuning strategies.",
+      link: "https://github.com/Usamaniaz219/Dino2Vision",
+      skills: ["PyTorch", "DINOv2", "Computer Vision", "Segmentation"],
+    },
+    {
+      name: "Virtual Try-On AI Application",
+      description:
+        "Full-stack app that lets users try on clothes using their own photos, powered by a custom ComfyUI workflow (GroundingDINO + SAM) for segmentation and overlay.",
+      link: "https://github.com/Usamaniaz219/virtual-tryon_project",
+      skills: ["Next.js", "FastAPI", "ComfyUI", "SAM", "GroundingDINO"],
+    },
+    {
+      name: "Autonomous Document Processing Agent",
+      description:
+        "Agent that watches directories for new documents, classifies and processes them, and files results into an Obsidian vault with human-in-the-loop approval.",
+      link: "https://github.com/Usamaniaz219/digital_employ_agent",
+      skills: ["Python", "Agentic AI", "Human-in-the-loop"],
+    },
+    {
+      name: "Location Explorer Agent",
+      description:
+        "Agent that finds underutilized commercial properties and recommends reuse strategies from zoning regulations, building data and regression models, with interactive Folium maps.",
+      link: "https://github.com/Usamaniaz219/Location_Explorer_Agent_",
+      skills: ["Python", "Machine Learning", "Folium", "Docker"],
+    },
+  ],
+  experience: [
+    {
+      company: "Motive (Remote)",
+      title: "AI/ML Engineer",
+      dateRange: "Mar 2026 - Jun 2026",
+      bullets: [
+        "Engineered scalable AI inference platforms with Kubernetes and NVIDIA Triton, reducing inference costs by 15× and improving throughput by 10×",
+        "Implemented real-time observability with Grafana and Prometheus across distributed inference workloads",
+      ],
+    },
+    {
+      company: "Zoneomics, Pakistan",
+      title: "AI/ML Engineer",
+      dateRange: "Mar 2023 - Mar 2026",
+      bullets: [
+        "Architected Agentic AI and RAG applications using LangChain, LangGraph, Python and n8n, automating 35% of manual research and lookup workflows",
+        "Engineered a QGIS plugin automating raster-to-vector boundary extraction with 98% accuracy, eliminating a recurring PKR 1,000/city manual processing cost",
+        "Engineered and deployed scalable FastAPI microservices on Docker and Kubernetes, powering enterprise-scale AI/ML workloads",
+      ],
+    },
+    {
+      company: "Capital University of Science & Technology (CUST), Islamabad",
+      title: "Deep Learning Researcher",
+      dateRange: "Jul 2022 - Mar 2023",
+      bullets: [
+        "Proposed a Contrastive Unpaired Translation (CUTv2T) approach for visible-to-thermal facial image translation, designed to work on unpaired training data",
+      ],
+    },
+  ],
+  education: [
+    {
+      school: "Capital University of Science & Technology (CUST), Islamabad",
+      degree: "M.S. Electrical Engineering (AI Specialization)",
+      dateRange: "2019 - 2022",
+      achievements: [
+        "Research on contrastive unpaired visible-to-thermal facial image translation",
+      ],
+    },
+    {
+      school: "The University of Lahore, Islamabad",
+      degree: "B.S. Electrical Engineering",
+      dateRange: "2014 - 2018",
+      achievements: [],
+    },
+    {
+      school: "Certifications",
+      degree: "Professional Certifications",
+      dateRange: "2023 - 2026",
+      achievements: [
+        "Certified Artificial Intelligence Developer, PIAIC (2023)",
+        "Data Engineering and Spark Foundations for AI and ML, Coursera (2026)",
+        "Deploying Deep Learning: Quantization, Serving, and Edge AI, Coursera (2026)",
+      ],
+    },
+  ],
+};
