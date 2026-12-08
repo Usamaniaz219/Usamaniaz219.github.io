@@ -65,6 +65,15 @@ export const siteConfig = {
       skills: ["LangGraph", "LangSmith", "Azure Video Indexer", "GPT-4o", "FastAPI"],
     },
     {
+      name: "Grounded Doc Chat",
+      image: "/projects/grounded-doc-chat.svg",
+      imageMobile: "/projects/grounded-doc-chat-mobile.svg",
+      description:
+        "Chat with your own documents and get answers grounded only in what you uploaded. Docling parses PDFs, Word and slides with layout and tables, chunks are indexed in Milvus per user session, and answers come from MMR retrieval, cross-encoder reranking and Gemini, with NeMo Guardrails screening every input and output. Tested and containerized, with CI/CD to AWS ECS.",
+      link: "https://github.com/Usamaniaz219/grounded-doc-chat",
+      skills: ["Python", "FastAPI", "LangChain", "Docling", "Milvus", "NeMo Guardrails", "Docker", "AWS ECS"],
+    },
+    {
       name: "Domain-Specific Semantic RAG System",
       image: "/projects/semantic-rag.svg",
       imageMobile: "/projects/semantic-rag-mobile.svg",
