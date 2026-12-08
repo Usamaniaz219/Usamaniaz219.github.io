@@ -66,6 +66,13 @@ export const siteConfig = {
       skills: ["Python", "RAG", "Hybrid Search", "Reranking", "AWS Bedrock"],
     },
     {
+      name: "AI News Collector",
+      description:
+        "Multi-agent pipeline that scrapes AI news from YouTube, Anthropic and OpenAI, summarizes each item with an LLM, ranks it against a user profile and emails a personalized daily digest. Supports OpenAI, Gemini and DeepSeek, with results stored in PostgreSQL.",
+      link: "https://github.com/Usamaniaz219/ai_news_collector",
+      skills: ["Python", "LLM Agents", "Web Scraping", "PostgreSQL", "SQLAlchemy", "Docker"],
+    },
+    {
       name: "Dino2Vision",
       description:
         "Production-ready framework for fine-tuning DINOv2 models for classification and semantic segmentation, with linear, partial and full fine-tuning strategies.",
