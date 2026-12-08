@@ -41,6 +41,7 @@ export const siteConfig = {
     {
       name: "Cloud Native AI Inference Platform",
       image: "/projects/inference-platform.svg",
+      imageMobile: "/projects/inference-platform-mobile.svg",
       description:
         "Kubernetes and NVIDIA Triton based inference platform with automated CI/CD, improving deployment speed and reducing infrastructure costs.",
       skills: ["Kubernetes", "NVIDIA Triton", "Docker", "CI/CD", "MLOps"],
@@ -48,6 +49,7 @@ export const siteConfig = {
     {
       name: "Zoning Ordinance Intelligence System",
       image: "/projects/zoning-intelligence.svg",
+      imageMobile: "/projects/zoning-intelligence-mobile.svg",
       description:
         "AI-powered RAG system that extracts and structures zoning regulations from HTML, PDF and Word documents using OCR and multimodal understanding.",
       link: "https://www.zoneomics.com/bassett",
@@ -56,6 +58,7 @@ export const siteConfig = {
     {
       name: "CompAssureEngine (Compliance Assurance Engine)",
       image: "/projects/compassure-engine.svg",
+      imageMobile: "/projects/compassure-engine-mobile.svg",
       description:
         "Agentic RAG platform that audits video advertisements against brand and regulatory rules, orchestrated as a LangGraph DAG over Azure Video Indexer transcripts, OCR and GPT-4o reasoning.",
       link: "https://github.com/Usamaniaz219/CompAssureEngine",
@@ -64,6 +67,7 @@ export const siteConfig = {
     {
       name: "Domain-Specific Semantic RAG System",
       image: "/projects/semantic-rag.svg",
+      imageMobile: "/projects/semantic-rag-mobile.svg",
       description:
         "RAG system for legal, medical and financial domains with query decomposition, semantic routing, hybrid dense/sparse retrieval and cross-encoder reranking across multiple LLM providers.",
       link: "https://github.com/Usamaniaz219/Domain-Specific-Sementic-Rag-System",
@@ -72,6 +76,7 @@ export const siteConfig = {
     {
       name: "AI News Collector",
       image: "/projects/ai-news-collector.svg",
+      imageMobile: "/projects/ai-news-collector-mobile.svg",
       description:
         "Multi-agent pipeline that scrapes AI news from YouTube, Anthropic and OpenAI, summarizes each item with an LLM, ranks it against a user profile and emails a personalized daily digest. Supports OpenAI, Gemini and DeepSeek, with results stored in PostgreSQL.",
       link: "https://github.com/Usamaniaz219/ai_news_collector",

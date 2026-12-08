@@ -78,12 +78,17 @@ const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
                         </p>
 
                         {project.image && (
-                          <img
-                            src={project.image}
-                            alt={project.imageAlt ?? `${project.name} architecture diagram`}
-                            loading="lazy"
-                            class="w-full rounded-lg sm:rounded-xl border border-gray-200 bg-white"
-                          />
+                          <picture>
+                            {project.imageMobile && (
+                              <source media="(max-width: 639px)" srcset={project.imageMobile} />
+                            )}
+                            <img
+                              src={project.image}
+                              alt={project.imageAlt ?? `${project.name} architecture diagram`}
+                              loading="lazy"
+                              class="w-full rounded-lg sm:rounded-xl border border-gray-200 bg-white"
+                            />
+                          </picture>
                         )}
 
                         {project.skills && project.skills.length > 0 && (
