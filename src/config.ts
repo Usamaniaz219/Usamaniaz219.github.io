@@ -78,9 +78,9 @@ export const siteConfig = {
       image: "/projects/semantic-rag.svg",
       imageMobile: "/projects/semantic-rag-mobile.svg",
       description:
-        "RAG system for legal, medical and financial domains with query decomposition, semantic routing, hybrid dense/sparse retrieval and cross-encoder reranking across multiple LLM providers.",
-      link: "https://github.com/Usamaniaz219/Domain-Specific-Sementic-Rag-System",
-      skills: ["Python", "RAG", "Hybrid Search", "Reranking", "AWS Bedrock"],
+        "RAG API for legal, medical and financial documents with query transformation, semantic routing, hybrid retrieval (dense embeddings + BM25 fused with RRF) and cross-encoder reranking, answering with Gemini or OpenAI.",
+      link: "https://github.com/Usamaniaz219/domain-specific-semantic-rag",
+      skills: ["Python", "RAG", "Hybrid Search", "BM25", "ChromaDB", "Reranking", "FastAPI"],
     },
     {
       name: "AI News Collector",
@@ -94,14 +94,14 @@ export const siteConfig = {
     {
       name: "Dino2Vision",
       description:
-        "Production-ready framework for fine-tuning DINOv2 models for classification and semantic segmentation, with linear, partial and full fine-tuning strategies.",
+        "Framework for fine-tuning DINOv2 vision transformers for image classification and semantic segmentation, with linear, partial and full fine-tuning and W&B, TensorBoard or MLflow tracking.",
       link: "https://github.com/Usamaniaz219/Dino2Vision",
       skills: ["PyTorch", "DINOv2", "Computer Vision", "Segmentation"],
     },
     {
       name: "Virtual Try-On AI Application",
       description:
-        "Full-stack app that lets users try on clothes using their own photos, powered by a custom ComfyUI workflow (GroundingDINO + SAM) for segmentation and overlay.",
+        "Full-stack app that swaps a garment in a person photo: GroundingDINO and SAM segment the clothing from a text prompt, and a ComfyUI workflow composites the new garment. Next.js UI with a FastAPI backend.",
       link: "https://github.com/Usamaniaz219/virtual-tryon_project",
       skills: ["Next.js", "FastAPI", "ComfyUI", "SAM", "GroundingDINO"],
     },
@@ -109,14 +109,12 @@ export const siteConfig = {
       name: "Autonomous Document Processing Agent",
       description:
         "Agent that watches directories for new documents, classifies and processes them, and files results into an Obsidian vault with human-in-the-loop approval.",
-      link: "https://github.com/Usamaniaz219/digital_employ_agent",
       skills: ["Python", "Agentic AI", "Human-in-the-loop"],
     },
     {
       name: "Location Explorer Agent",
       description:
         "Agent that finds underutilized commercial properties and recommends reuse strategies from zoning regulations, building data and regression models, with interactive Folium maps.",
-      link: "https://github.com/Usamaniaz219/Location_Explorer_Agent_",
       skills: ["Python", "Machine Learning", "Folium", "Docker"],
     },
   ],
