@@ -48,5 +48,5 @@
 <line x1="468.0" y1="166.0" x2="488.0" y2="166.0" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
 <line x1="624.0" y1="166.0" x2="644.0" y2="166.0" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
 <rect x="24" y="290" width="752" height="32" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
-<text x="400.0" y="311" text-anchor="middle" font-size="13" fill="#1d4ed8">LLMs: OpenAI · Anthropic · Hugging Face · AWS Bedrock</text>
+<text x="400.0" y="311" text-anchor="middle" font-size="13" fill="#1d4ed8">LLMs: OpenAI · Gemini</text>
 </svg>

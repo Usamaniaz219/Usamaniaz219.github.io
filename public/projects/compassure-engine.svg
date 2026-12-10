@@ -26,7 +26,7 @@
 <text x="499.0" y="128.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">AI Search</text>
 <text x="499.0" y="147.0" text-anchor="middle" font-size="12.5" fill="#6b7280">brand rules</text>
 <rect x="426.0" y="172.0" width="146.0" height="56" rx="8" fill="#111827" stroke="#111827"/>
-<text x="499.0" y="196.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">GPT-4o</text>
+<text x="499.0" y="196.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Azure OpenAI</text>
 <text x="499.0" y="215.0" text-anchor="middle" font-size="12.5" fill="#cbd5e1">RAG audit</text>
 <text x="697.0" y="40" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="0.08em" fill="#1d4ed8">OUTPUT</text>
 <rect x="618.0" y="56" width="158.0" height="220" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>

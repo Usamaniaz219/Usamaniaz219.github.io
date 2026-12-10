@@ -46,6 +46,5 @@
 <rect x="184.0" y="684.0" width="156.0" height="44" rx="8" fill="#ffffff" stroke="#d1d5db"/>
 <text x="262.0" y="712.0" text-anchor="middle" font-size="17" font-weight="600" fill="#111827">Citations</text>
 <rect x="12" y="750" width="336" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
-<text x="180.0" y="773" text-anchor="middle" font-size="14" fill="#1d4ed8">LLMs: OpenAI · Anthropic · Hugging</text>
-<text x="180.0" y="793" text-anchor="middle" font-size="14" fill="#1d4ed8">Face · AWS Bedrock</text>
+<text x="180.0" y="783" text-anchor="middle" font-size="14" fill="#1d4ed8">LLMs: OpenAI · Gemini</text>
 </svg>

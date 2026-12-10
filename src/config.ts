@@ -60,9 +60,9 @@ export const siteConfig = {
       image: "/projects/compassure-engine.svg",
       imageMobile: "/projects/compassure-engine-mobile.svg",
       description:
-        "Agentic RAG platform that audits video advertisements against brand and regulatory rules, orchestrated as a LangGraph DAG over Azure Video Indexer transcripts, OCR and GPT-4o reasoning.",
+        "Agentic RAG platform that audits video advertisements against brand and regulatory rules, orchestrated as a LangGraph DAG: Azure Video Indexer extracts transcripts and on-screen text, Azure AI Search retrieves the relevant rules, and Azure OpenAI judges each violation.",
       link: "https://github.com/Usamaniaz219/CompAssureEngine",
-      skills: ["LangGraph", "LangSmith", "Azure Video Indexer", "GPT-4o", "FastAPI"],
+      skills: ["LangGraph", "Azure Video Indexer", "Azure AI Search", "Azure OpenAI", "FastAPI"],
     },
     {
       name: "Grounded Doc Chat",
