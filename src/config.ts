@@ -109,6 +109,7 @@ export const siteConfig = {
       name: "Autonomous Document Processing Agent",
       description:
         "Agent that watches directories for new documents, classifies and processes them, and files results into an Obsidian vault with human-in-the-loop approval.",
+      link: "https://github.com/Usamaniaz219/digital_employ_agent",
       skills: ["Python", "Agentic AI", "Human-in-the-loop"],
     },
     {
