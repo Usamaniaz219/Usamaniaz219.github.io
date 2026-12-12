@@ -6,7 +6,7 @@ export const siteConfig = {
   accentColor: "#1d4ed8",
   social: {
     email: "ahmadusama34@gmail.com",
-    linkedin: "https://www.linkedin.com/in/usamaniaz219",
+    linkedin: "https://linkedin.com/in/usama-ahmad-85b509136",
     github: "https://github.com/Usamaniaz219",
   },
   aboutMe:
